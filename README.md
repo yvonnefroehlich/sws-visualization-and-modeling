@@ -8,7 +8,10 @@ MATLAB and Python code for visualization and modeling of shear wave splitting ob
 - The modeling routine is applicable for the _energy minimization_ method ([**_Silver, Chan 1991_**](https://doi.org/10.1029/91JB00899)).
 - Extended and strongly modified from [sws_tools](https://github.com/michaelgrund/sws_tools) by [Michael Grund](https://github.com/michaelgrund).
 
-_No AI tools or agents are used to develope these contents._
+>[!NOTE]
+> * Scripts are available up on acceptance of the related publication.
+> * Updates regarding the new alias system and high-level methods will be made over time.
+> * No AI tools or agents are used to develop these contents.
 
 
 ## Content
